@@ -32,7 +32,7 @@ export default function PrototypeShowcase() {
         <div className="mb-12 space-y-5">
           <div className="flex flex-wrap items-center gap-4">
             <a
-              href="https://kinstellation-alyssa19.vercel.app/login"
+              href="https://kinstellation-psi.vercel.app/login"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-full bg-[#B7A9F5] px-8 py-4 text-center font-semibold text-[#17152F] transition hover:bg-[#FFE0AA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFE0AA]"
