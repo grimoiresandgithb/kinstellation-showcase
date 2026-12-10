@@ -46,7 +46,7 @@ h3 {
       rgba(23, 21, 47, 0.55),
       rgba(23, 21, 47, 0.78)
     ),
-    url("/images/nebula-background.png");
+    url("../public//images//cosmicBackground.png");
 
   background-size: cover;
   background-position: center;

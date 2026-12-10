@@ -7,7 +7,7 @@ export default function Hero() {
     >
       <div className="mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center px-6 py-16 text-center">
         <p className="mb-6 text-xs font-semibold uppercase tracking-[0.25em] text-[#F276B5] sm:text-sm">
-          A personal relationship management app
+          A thoughtful connection companion
         </p>
 
         <h1 className="font-display mb-8 text-5xl font-semibold tracking-wide text-[#FFE0AA] sm:text-6xl md:text-7xl">
@@ -25,23 +25,25 @@ export default function Hero() {
         </div>
 
         <p className="mt-9 max-w-2xl text-base leading-relaxed text-[#F6F0FF]/85 sm:text-lg">
-          A thoughtful new way to organize the details that
-          make our relationships meaningful.
+          Remember the little things that make people feel
+          seen. Capture details naturally, organize meaningful
+          memories, and explore the connections that make
+          your universe unique.
         </p>
 
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <a
-            href="#idea"
+            href="#prototype"
             className="rounded-full bg-[#B7A9F5] px-7 py-3 font-semibold text-[#17152F] transition hover:bg-[#FFE0AA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFE0AA]"
           >
-            Explore the Project
+            Explore the Prototype
           </a>
 
           <a
-            href="#creator"
+            href="#idea"
             className="rounded-full border border-[#B7A9F5] px-7 py-3 font-semibold text-[#F6F0FF] transition hover:bg-[#302546] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFE0AA]"
           >
-            Meet the Creator
+            Explore the Project
           </a>
         </div>
 

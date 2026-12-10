@@ -22,27 +22,47 @@ export default function PrototypeShowcase() {
         </h2>
 
         <p className="mb-8 max-w-3xl text-base leading-8 text-[#F6F0FF]/90 sm:text-lg">
-          Step into a fictional universe of 21 stars connected through friendships, family, and chosen community.
-          Explore their relationships, discover the little things worth remembering, and ask Kinstellation 
-          questions using natural language.
+          Kinstellation is becoming a working connection companion.
+          Create stars for the people in your life, capture meaningful
+          details using natural language, and review what Kinstellation
+          understands before saving it to your personal universe.
         </p>
+ 
+        {/* Prototype and demo access */}
+        <div className="mb-12 space-y-5">
+          <div className="flex flex-wrap items-center gap-4">
+            <a
+              href="https://kinstellation-alyssa19.vercel.app/login"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-full bg-[#B7A9F5] px-8 py-4 text-center font-semibold text-[#17152F] transition hover:bg-[#FFE0AA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFE0AA]"
+            >
+              Explore the Working Prototype ↗
+            </a>
 
-        {/* Interactive demo button */}
-        <div className="mb-12 flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-start sm:text-left">
-          <a
-            href="https://kinstellation-alyssa19.vercel.app/demo"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center rounded-full bg-[#B7A9F5] px-8 py-4 text-center font-semibold text-[#17152F] transition hover:bg-[#FFE0AA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFE0AA]"
-          >
-            Launch Interactive Demo ↗
-          </a>
+            <a
+              href="https://kinstellation-alyssa19.vercel.app/demo"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-full border border-[#B7A9F5]/60 px-7 py-4 text-center font-semibold text-[#F6F0FF] transition hover:bg-[#302546] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFE0AA]"
+            >
+              Preview the Demo Universe ↗
+            </a>
+          </div>
 
-          <p className="text-sm text-[#F6F0FF]/70">
-            Explore 21 fictional stars, their connections,
-            and meaningful memories. No account required.
+          <p className="max-w-2xl text-sm leading-6 text-[#F6F0FF]/70">
+            The working prototype supports personal accounts,
+            AI-assisted memory capture, and editable confirmations.
+            Prefer to look around first? Explore a fictional
+            constellation without signing in.
+          </p>
+
+          <p className="max-w-2xl text-xs leading-5 text-[#65CFDF]">
+            Kinstellation is an evolving prototype. Some features
+            are still in development.
           </p>
         </div>
+
 
         {/* Featured constellation screenshot */}
         <div className="overflow-hidden rounded-3xl border border-[#B7A9F5]/30 bg-[#302546]/80 p-4 shadow-2xl sm:p-7">
@@ -65,16 +85,16 @@ export default function PrototypeShowcase() {
               Relationships, visualized.
             </h3>
 
-            <p className="max-w-2xl leading-7 text-[#F6F0FF]/85">
-              Explore an interactive constellation that
-              brings your connections together in one
-              visual space.
-            </p>
+          <p className="max-w-2xl leading-7 text-[#F6F0FF]/85">
+            Explore your personal constellation, discover how the
+            people in your life are connected, and open their
+            profiles to revisit meaningful memories.
+          </p>
           </div>
         </div>
 
         {/* Three feature screenshots */}
-        <div className="mt-8 grid gap-6 md:grid-cols-3">
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
           {/* Star Profile */}
           <div className="rounded-3xl border border-[#F276B5]/25 bg-[#302546]/80 p-5 shadow-xl">
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-[#17152F]">
@@ -96,10 +116,11 @@ export default function PrototypeShowcase() {
                 Every star has a story.
               </h3>
 
-              <p className="text-sm leading-7 text-[#F6F0FF]/85">
-                Individual profiles provide a home for
-                meaningful information about each person.
-              </p>
+            <p className="text-sm leading-7 text-[#F6F0FF]/85">
+              Give each person a place in your universe, with
+              meaningful memories, interests, and details that
+              make them unique.
+            </p>
             </div>
           </div>
 
@@ -108,7 +129,7 @@ export default function PrototypeShowcase() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-[#17152F]">
               <Image
                 src="/images/add-detail.png"
-                alt="Kinstellation interface for adding a detail to a person's profile"
+                alt="Kinstellation Quick Note interface with text and voice input"
                 fill
                 sizes="(max-width: 768px) 100vw, 320px"
                 className="object-contain"
@@ -125,38 +146,9 @@ export default function PrototypeShowcase() {
               </h3>
 
               <p className="text-sm leading-7 text-[#F6F0FF]/85">
-                Capture meaningful details directly within
-                the context of a connection.
-              </p>
-            </div>
-          </div>
-
-          {/* Search */}
-          <div className="rounded-3xl border border-[#B7A9F5]/25 bg-[#302546]/80 p-5 shadow-xl">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-[#17152F]">
-              <Image
-                src="/images/search.png"
-                alt="Kinstellation search interface displaying matching information"
-                fill
-                sizes="(max-width: 768px) 100vw, 320px"
-                className="object-contain"
-              />
-            </div>
-
-            <div className="pt-7">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-[#B7A9F5]">
-                04 / Find what matters
-              </p>
-
-              <h3 className="mb-3 text-xl text-[#FFE0AA]">
-                Remember without searching your memory.
-              </h3>
-
-              <p className="text-sm leading-7 text-[#F6F0FF]/85">
-                Ask questions like &ldquo;Who likes pottery?&rdquo;
-                or &ldquo;What does Maya enjoy?&rdquo;
-                Kinstellation searches saved memories and interests
-                to help you find the information that matters.
+                Type or speak naturally. Kinstellation interprets
+                your note, organizes meaningful details, and lets
+                you review everything before saving.
               </p>
             </div>
           </div>

@@ -13,35 +13,36 @@ const currentFeatures = [
   {
     title: "Connected relationships",
     description:
-      "Discover how the people in your universe are connected through family, friendship, and chosen community.",
+      "Explore how the people in your universe are connected through family, friendship, and chosen community.",
   },
   {
-    title: "Voice-to-text input",
+    title: "Natural-language memory capture",
     description:
-      "Ask questions or capture thoughts using your voice, with everything returned as readable text.",
+      "Simply type or speak what you want to remember. Kinstellation interprets your words and organizes meaningful details.",
   },
   {
-    title: "AI-assisted search",
+    title: "AI-assisted organization",
     description:
-      "Ask natural-language questions like 'Who likes pottery?' or 'What does Maya enjoy?' to find relevant saved information.",
+      "Create a new star or capture multiple memories from a single thought, with an editable confirmation before saving.",
   },
   {
-    title: "Flexible memory capture",
+    title: "Your personal universe",
     description:
-      "Capture meaningful details using natural-language input or organize them within individual profiles.",
+      "Save your stars and memories to your own account, creating a constellation that grows as you add meaningful connections.",
   },
+  {
+  title: "Intelligent memory retrieval",
+  description:
+    "Ask natural-language questions to find saved memories, discover shared interests, and revisit meaningful details about the people in your universe.",
+},
 ];
+
 
 const futureFeatures = [
   {
     title: "Thoughtful reminders",
     description:
       "Explore optional birthday, occasion, and context-aware reminders that surface useful information at the right moment.",
-  },
-  {
-    title: "Smarter memory capture",
-    description:
-      "Expand AI-assisted input to recognize and organize multiple meaningful details from a single thought, with user confirmation before saving.",
   },
   {
     title: "Discover shared interests",
@@ -54,6 +55,7 @@ const futureFeatures = [
       "Develop more ways to organize, explore, and maintain meaningful connections while keeping the experience flexible and low-pressure.",
   },
 ];
+
 
 export default function Features() {
   return (
@@ -76,8 +78,8 @@ export default function Features() {
 
         <p className="mb-12 max-w-3xl text-base leading-8 text-[#F6F0FF]/85 sm:text-lg">
           Kinstellation combines visual navigation,
-          meaningful memories, and intelligent search
-          to help you remember what matters.
+          meaningful memories, and natural-language
+          interaction to help you remember what matters.
           The goal is to reduce cognitive effort without
           making relationships feel like another task list.
         </p>
@@ -128,9 +130,9 @@ export default function Features() {
 
           <p className="mt-9 border-t border-[#B7A9F5]/20 pt-6 text-sm italic text-[#B7A9F5]">
             Kinstellation is an evolving prototype.
-            The public demo showcases its current
-            capabilities using fictional data;
-            future features are exploratory.
+            Its current features can be explored through
+            a working application, while additional
+            capabilities remain in development.
           </p>
         </div>
       </div>
